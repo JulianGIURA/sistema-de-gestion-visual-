@@ -1,0 +1,1516 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+GEstion
+</name>
+</assembly>
+<members>
+<member name="P:VentaTec10.My.Resources.Resources.ResourceManager">
+	<summary>
+  Devuelve la instancia de ResourceManager almacenada en caché utilizada por esta clase.
+</summary>
+</member><member name="P:VentaTec10.My.Resources.Resources.Culture">
+	<summary>
+  Reemplaza la propiedad CurrentUICulture del subproceso actual para todas las
+  búsquedas de recursos mediante esta clase de recurso con establecimiento inflexible de tipos.
+</summary>
+</member><member name="T:VentaTec10.My.Resources.Resources">
+	<summary>
+  Clase de recurso con establecimiento inflexible de tipos, para buscar cadenas traducidas, etc.
+</summary>
+</member><member name="T:VentaTec10.valoresDataSet.ValoresDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.valoresDataSet.ValoresRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.valoresDataSet.ValoresRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.valoresDataSet">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:VentaTec10.valoresDataSetTableAdapters.ValoresTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:VentaTec10.valoresDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(VentaTec10.valoresDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:VentaTec10.valoresDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(VentaTec10.valoresDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:VentaTec10.valoresDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(VentaTec10.valoresDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:VentaTec10.valoresDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:VentaTec10.valoresDataSetTableAdapters.TableAdapterManager.UpdateAll(VentaTec10.valoresDataSet)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:VentaTec10.valoresDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:VentaTec10.valoresDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:VentaTec10.valoresDataSetTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VBancoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VClienteDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VCondicionImpositivaDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VCuentaCompraDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VDepositoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VEmpresaDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VFamiliaProductoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VImpuestoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VListaPrecioDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VListaPrecioPorClienteDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VListaPrecioPorListaDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionAnadidoCDDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionAnadidoCPDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionCDDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionCPDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VProductoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VProductoImpuestoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VProveedorDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VRubroDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoComprobanteDineroDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoComprobanteProductoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoComprobanteProductoImpuestoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoValorDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTransporteDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VVendedorDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VBancoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VClienteRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VCondicionImpositivaRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VCuentaCompraRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VDepositoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VEmpresaRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VFamiliaProductoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VImpuestoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VListaPrecioRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VListaPrecioPorClienteRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VListaPrecioPorListaRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionAnadidoCDRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionAnadidoCPRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionCDRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionCPRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VProductoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VProductoImpuestoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VProveedorRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VRubroRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoComprobanteDineroRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoComprobanteProductoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoComprobanteProductoImpuestoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoValorRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTransporteRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VVendedorRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VBancoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VClienteRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VCondicionImpositivaRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VCuentaCompraRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VDepositoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VEmpresaRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VFamiliaProductoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VImpuestoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VListaPrecioRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VListaPrecioPorClienteRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VListaPrecioPorListaRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionAnadidoCDRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionAnadidoCPRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionCDRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VNumeracionCPRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VProductoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VProductoImpuestoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VProveedorRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VRubroRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoComprobanteDineroRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoComprobanteProductoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoComprobanteProductoImpuestoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTipoValorRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VTransporteRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet.VVendedorRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventaDataSet">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VBancoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VClienteTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VCondicionImpositivaTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VCuentaCompraTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VDepositoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VEmpresaTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VFamiliaProductoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VImpuestoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VListaPrecioTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VListaPrecioPorClienteTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VListaPrecioPorListaTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VNumeracionAnadidoCDTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VNumeracionAnadidoCPTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VNumeracionCDTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VNumeracionCPTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VProductoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VProductoImpuestoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VProveedorTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VRubroTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VTipoComprobanteDineroTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VTipoComprobanteProductoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VTipoComprobanteProductoImpuestoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VTipoValorTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VTransporteTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.VVendedorTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:VentaTec10.ventaDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(VentaTec10.ventaDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:VentaTec10.ventaDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(VentaTec10.ventaDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:VentaTec10.ventaDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(VentaTec10.ventaDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:VentaTec10.ventaDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:VentaTec10.ventaDataSetTableAdapters.TableAdapterManager.UpdateAll(VentaTec10.ventaDataSet)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:VentaTec10.ventaDataSetTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteDineroDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoCuentaCompraDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoImpuestosDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoProductosDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoProductosImpuestosDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VCtaCteBancoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VCtaCteClienteDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VCtaCteProveedorDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VExistenciasDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VTipoValorBancoExtraccionDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VTipoValorCarteraVigenteDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VTipoValorComprobanteDineroDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteDineroRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoCuentaCompraRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoImpuestosRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoProductosRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoProductosImpuestosRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VCtaCteBancoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VCtaCteClienteRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VCtaCteProveedorRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VExistenciasRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VTipoValorBancoExtraccionRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VTipoValorCarteraVigenteRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VTipoValorComprobanteDineroRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteDineroRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoCuentaCompraRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoImpuestosRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoProductosRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VComprobanteProductoProductosImpuestosRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VCtaCteBancoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VCtaCteClienteRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VCtaCteProveedorRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VExistenciasRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VTipoValorBancoExtraccionRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VTipoValorCarteraVigenteRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet.VTipoValorComprobanteDineroRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.registroDataSet">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VComprobanteDineroTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VComprobanteProductoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VComprobanteProductoCuentaCompraTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VComprobanteProductoImpuestosTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VComprobanteProductoProductosTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VComprobanteProductoProductosImpuestosTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VCtaCteBancoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VCtaCteClienteTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VCtaCteProveedorTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VExistenciasTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VTipoValorBancoExtraccionTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VTipoValorCarteraVigenteTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.VTipoValorComprobanteDineroTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:VentaTec10.registroDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(VentaTec10.registroDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:VentaTec10.registroDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(VentaTec10.registroDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:VentaTec10.registroDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(VentaTec10.registroDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:VentaTec10.registroDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:VentaTec10.registroDataSetTableAdapters.TableAdapterManager.UpdateAll(VentaTec10.registroDataSet)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:VentaTec10.registroDataSetTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteDineroDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoCuentaCompraDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoImpuestosDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoProductosDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoProductosImpuestosDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VCtaCteBancoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VCtaCteClienteDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VCtaCteProveedorDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VExistenciasDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VTipoValorBancoExtraccionDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VTipoValorCarteraVigenteDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VTipoValorComprobanteDineroDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteDineroRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoCuentaCompraRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoImpuestosRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoProductosRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoProductosImpuestosRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VCtaCteBancoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VCtaCteClienteRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VCtaCteProveedorRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VExistenciasRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VTipoValorBancoExtraccionRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VTipoValorCarteraVigenteRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VTipoValorComprobanteDineroRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteDineroRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoCuentaCompraRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoImpuestosRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoProductosRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VComprobanteProductoProductosImpuestosRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VCtaCteBancoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VCtaCteClienteRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VCtaCteProveedorRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VExistenciasRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VTipoValorBancoExtraccionRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VTipoValorCarteraVigenteRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet.VTipoValorComprobanteDineroRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.regisDataSet">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VComprobanteDineroTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VComprobanteProductoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VComprobanteProductoCuentaCompraTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VComprobanteProductoImpuestosTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VComprobanteProductoProductosTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VComprobanteProductoProductosImpuestosTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VCtaCteBancoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VCtaCteClienteTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VCtaCteProveedorTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VExistenciasTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VTipoValorBancoExtraccionTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VTipoValorCarteraVigenteTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.VTipoValorComprobanteDineroTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:VentaTec10.regisDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(VentaTec10.regisDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:VentaTec10.regisDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(VentaTec10.regisDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:VentaTec10.regisDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(VentaTec10.regisDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:VentaTec10.regisDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:VentaTec10.regisDataSetTableAdapters.TableAdapterManager.UpdateAll(VentaTec10.regisDataSet)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:VentaTec10.regisDataSetTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.ConfiguracionDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.DocumentacionDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VBancoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VClienteDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VCondicionImpositivaDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VCuentaCompraDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VDepositoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VEmpresaDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VEmpresasDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VFamiliaProductoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VImpuestoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VListaPrecioDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VListaPrecioPorClienteDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VListaPrecioPorListaDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionAnadidoCDDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionAnadidoCPDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionCDDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionCPDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VProductoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VProductoImpuestoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VProveedorDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VRubroDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoComprobanteDineroDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoComprobanteProductoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoComprobanteProductoImpuestoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoValorDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTransporteDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VUsuariosDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VUsuariosPermisosDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VVendedorDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.ConfiguracionRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.DocumentacionRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VBancoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VClienteRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VCondicionImpositivaRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VCuentaCompraRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VDepositoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VEmpresaRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VEmpresasRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VFamiliaProductoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VImpuestoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VListaPrecioRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VListaPrecioPorClienteRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VListaPrecioPorListaRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionAnadidoCDRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionAnadidoCPRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionCDRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionCPRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VProductoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VProductoImpuestoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VProveedorRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VRubroRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoComprobanteDineroRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoComprobanteProductoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoComprobanteProductoImpuestoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoValorRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTransporteRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VUsuariosRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VUsuariosPermisosRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VVendedorRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.ConfiguracionRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.DocumentacionRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VBancoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VClienteRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VCondicionImpositivaRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VCuentaCompraRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VDepositoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VEmpresaRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VEmpresasRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VFamiliaProductoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VImpuestoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VListaPrecioRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VListaPrecioPorClienteRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VListaPrecioPorListaRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionAnadidoCDRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionAnadidoCPRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionCDRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VNumeracionCPRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VProductoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VProductoImpuestoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VProveedorRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VRubroRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoComprobanteDineroRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoComprobanteProductoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoComprobanteProductoImpuestoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTipoValorRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VTransporteRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VUsuariosRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VUsuariosPermisosRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet.VVendedorRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSet">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.ConfiguracionTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.DocumentacionTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VBancoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VClienteTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VCondicionImpositivaTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VCuentaCompraTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VDepositoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VEmpresaTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VEmpresasTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VFamiliaProductoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VImpuestoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VListaPrecioTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VListaPrecioPorClienteTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VListaPrecioPorListaTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VNumeracionAnadidoCDTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VNumeracionAnadidoCPTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VNumeracionCDTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VNumeracionCPTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VProductoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VProductoImpuestoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VProveedorTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VRubroTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VTipoComprobanteDineroTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VTipoComprobanteProductoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VTipoComprobanteProductoImpuestoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VTipoValorTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VTransporteTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VUsuariosTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VUsuariosPermisosTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.VVendedorTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:VentaTec10.ventatecDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(VentaTec10.ventatecDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:VentaTec10.ventatecDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(VentaTec10.ventatecDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:VentaTec10.ventatecDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(VentaTec10.ventatecDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:VentaTec10.ventatecDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:VentaTec10.ventatecDataSetTableAdapters.TableAdapterManager.UpdateAll(VentaTec10.ventatecDataSet)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:VentaTec10.ventatecDataSetTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+</members>
+</doc>

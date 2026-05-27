@@ -1,0 +1,178 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD><BODY>
+<OBJECT type="text/site properties">
+	<param name="ImageType" value="Folder">
+</OBJECT>
+<UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="General">
+		<param name="Local" value="General.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Control de usuarios">
+			<param name="Local" value="usuario.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Trabajo en red multiusuario">
+			<param name="Local" value="red.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Compactar y reparar base de datos">
+			<param name="Local" value="compactar.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Tablero de control">
+			<param name="Local" value="tablerocontrol.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Base de datos">
+		<param name="Local" value="base.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Empresas">
+			<param name="Local" value="empresa.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Clientes">
+			<param name="Local" value="cliente.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Proveedores">
+			<param name="Local" value="proveedor.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Bancos">
+			<param name="Local" value="banco.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Cuentas corrientes">
+			<param name="Local" value="ctacte.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Cuentas de compras">
+			<param name="Local" value="ctacompra.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Productos">
+			<param name="Local" value="producto.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Familia y rubros de productos">
+				<param name="Local" value="fliaproducto.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Punto de pedido de productos">
+				<param name="Local" value="ptopedido.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Impuestos">
+				<param name="Local" value="impuesto.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Configuraci&oacute;n de precios">
+			<param name="Local" value="precio.htm">
+			<param name="ImageNumber" value="11">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Vendedores">
+			<param name="Local" value="vendedor.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Comisiones de vendedores">
+				<param name="Local" value="comisionvendedor.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Dep&oacute;sitos y existencia de productos">
+			<param name="Local" value="deposito.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Transportistas">
+			<param name="Local" value="transporte.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Numeraci&oacute;n de comprobantes">
+			<param name="Local" value="numeracion.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Valores econ&oacute;micos">
+			<param name="Local" value="valores.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Comprobantes">
+		<param name="Local" value="comprobante.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Comprobantes de dinero">
+			<param name="Local" value="cd.htm">
+			<param name="ImageNumber" value="11">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Recibos y &oacute;rdenes de pago">
+				<param name="Local" value="recibo.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Valores econ&oacute;micos">
+				<param name="Local" value="valores.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Fecha promedio de pago">
+				<param name="Local" value="fechapromedio.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Comprobantes de productos">
+			<param name="Local" value="cp.htm">
+			<param name="ImageNumber" value="11">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Cuentas de compras">
+				<param name="Local" value="ctacompra.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Impuestos">
+				<param name="Local" value="impuesto.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Facturas">
+				<param name="Local" value="factura.htm">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Formato de imprenta de facturas">
+					<param name="Local" value="imprenta.htm">
+					</OBJECT>
+			</UL>
+		</UL>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Listados configurables">
+		<param name="Local" value="listado.htm">
+		<param name="ImageNumber" value="5">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Libro IVA ventas">
+			<param name="Local" value="ivaventa.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Libro IVA Compras">
+			<param name="Local" value="ivacompra.htm">
+			</OBJECT>
+	</UL>
+</UL>
+</BODY></HTML>

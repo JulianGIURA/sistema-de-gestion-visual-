@@ -1,0 +1,890 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <PlatformTarget>x86</PlatformTarget>
+    <ProjectType>Local</ProjectType>
+    <ProductVersion>8.0.30319</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C84DAC57-BFC6-4C5A-9331-6F6F6BF21FF2}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon>
+    </ApplicationIcon>
+    <AssemblyKeyContainerName />
+    <AssemblyName>GEstion</AssemblyName>
+    <AssemblyOriginatorKeyFile />
+    <AssemblyOriginatorKeyMode>None</AssemblyOriginatorKeyMode>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>WinExe</OutputType>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <RootNamespace>VentaTec10</RootNamespace>
+    <StartupObject>VentaTec10.My.MyApplication</StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <OldToolsVersion>0.0</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>GEstion.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile />
+    <DefineConstants />
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>GEstion.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile />
+    <DefineConstants />
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <COMReference Include="JRO">
+      <Guid>{AC3B8B4C-B6CA-11D1-9F31-00C04FC29D52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>6</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+    </COMReference>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Name>System.Windows.Forms</Name>
+    </Reference>
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Acercade.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AExistencia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="BValorEconomico.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CBanco.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CComisionVendedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CComprobanteDinero.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CComprobanteProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CCuentaCompra.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CDeposito.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CEComprobanteDinero.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CEComprobanteProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CExistencia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CFamilia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CFechaPromedio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CImpositiva.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CImpuesto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CListaPrecio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CNumeracion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CompactarBD.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuracion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CPrecioCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CPrecioLista.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CProveedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CResumenBanco.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CRubroProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CSaldoBanco.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CSaldoCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CSaldoProveedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CTipoValor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CTransporte.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CVendedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EComprobanteDinero.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EComprobanteProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EValorBanco.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ICDComprobanteProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ICDValorCartera.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ICDValorEconomico.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IconMenuItem.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ICPComprobanteProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ICPCtaCompra.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ICPHerencia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ICPProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LAcreedores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LBanco.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LCheque.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LComprobanteDinero.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LComprobanteProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LCtaCompra.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LDeposito.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LDeudores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LExistenciaProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ListViewColumnSorter.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="LLibroIVACompra.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LLibroIVAVenta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LPrecioCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LPrecioLista.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LProveedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LResumenAcreedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LResumenDeudor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LRubro.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LTransporte.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LVendedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Maestro.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDocumento.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mensaje.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MExistencia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MImpuesto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MPrecio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="NActivacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NBanco.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NComprobanteDinero.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NComprobanteProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NCuentaCompra.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NDeposito.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NEmpresa.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NFamilia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NImpositiva.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NImpuesto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NListaPrecio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NNumeracion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NPrecioCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NPrecioLista.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NProveedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NRubroProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NTipoValor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NTransporte.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NUsuario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NVendedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Operacion.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="PUsuario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RComprobanteDinero.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RComprobanteProducto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="regisDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>regisDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="registroDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>registroDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="TableroControl.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Usuario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="valoresDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>valoresDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Variable.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ventaDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ventaDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="VentaTec.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ventatecDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ventatecDataSet.xsd</DependentUpon>
+    </Compile>
+    <None Include="app.config" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <Content Include="regis.mdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="registro.mdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="valores.mdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="venta.mdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="VentaTec.ico" />
+    <Content Include="ventatec.mdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="Acercade.resx">
+      <DependentUpon>Acercade.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AExistencia.resx">
+      <DependentUpon>AExistencia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BValorEconomico.resx">
+      <DependentUpon>BValorEconomico.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CBanco.resx">
+      <DependentUpon>CBanco.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CCliente.resx">
+      <DependentUpon>CCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CComisionVendedor.resx">
+      <DependentUpon>CComisionVendedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CComprobanteDinero.resx">
+      <DependentUpon>CComprobanteDinero.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CComprobanteProducto.resx">
+      <DependentUpon>CComprobanteProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CCuentaCompra.resx">
+      <DependentUpon>CCuentaCompra.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CDeposito.resx">
+      <DependentUpon>CDeposito.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CEComprobanteDinero.resx">
+      <DependentUpon>CEComprobanteDinero.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CEComprobanteProducto.resx">
+      <DependentUpon>CEComprobanteProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CExistencia.resx">
+      <DependentUpon>CExistencia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CFamilia.resx">
+      <DependentUpon>CFamilia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CFechaPromedio.resx">
+      <DependentUpon>CFechaPromedio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CImpositiva.resx">
+      <DependentUpon>CImpositiva.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CImpuesto.resx">
+      <DependentUpon>CImpuesto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CListaPrecio.resx">
+      <DependentUpon>CListaPrecio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CNumeracion.resx">
+      <DependentUpon>CNumeracion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompactarBD.resx">
+      <DependentUpon>CompactarBD.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuracion.resx">
+      <DependentUpon>Configuracion.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CPrecioCliente.resx">
+      <DependentUpon>CPrecioCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CPrecioLista.resx">
+      <DependentUpon>CPrecioLista.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CProducto.resx">
+      <DependentUpon>CProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CProveedor.resx">
+      <DependentUpon>CProveedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CResumenBanco.resx">
+      <DependentUpon>CResumenBanco.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRubroProducto.resx">
+      <DependentUpon>CRubroProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CSaldoBanco.resx">
+      <DependentUpon>CSaldoBanco.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CSaldoCliente.resx">
+      <DependentUpon>CSaldoCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CSaldoProveedor.resx">
+      <DependentUpon>CSaldoProveedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CTipoValor.resx">
+      <DependentUpon>CTipoValor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CTransporte.resx">
+      <DependentUpon>CTransporte.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CVendedor.resx">
+      <DependentUpon>CVendedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EComprobanteDinero.resx">
+      <DependentUpon>EComprobanteDinero.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EComprobanteProducto.resx">
+      <DependentUpon>EComprobanteProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EValorBanco.resx">
+      <DependentUpon>EValorBanco.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ICDComprobanteProducto.resx">
+      <DependentUpon>ICDComprobanteProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ICDValorCartera.resx">
+      <DependentUpon>ICDValorCartera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ICDValorEconomico.resx">
+      <DependentUpon>ICDValorEconomico.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IconMenuItem.resx">
+      <DependentUpon>IconMenuItem.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ICPComprobanteProducto.resx">
+      <DependentUpon>ICPComprobanteProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ICPCtaCompra.resx">
+      <DependentUpon>ICPCtaCompra.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ICPHerencia.resx">
+      <DependentUpon>ICPHerencia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ICPProducto.resx">
+      <DependentUpon>ICPProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LAcreedores.resx">
+      <DependentUpon>LAcreedores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LBanco.resx">
+      <DependentUpon>LBanco.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LCheque.resx">
+      <DependentUpon>LCheque.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LCliente.resx">
+      <DependentUpon>LCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LComprobanteDinero.resx">
+      <DependentUpon>LComprobanteDinero.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LComprobanteProducto.resx">
+      <DependentUpon>LComprobanteProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LCtaCompra.resx">
+      <DependentUpon>LCtaCompra.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LDeposito.resx">
+      <DependentUpon>LDeposito.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LDeudores.resx">
+      <DependentUpon>LDeudores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LExistenciaProducto.resx">
+      <DependentUpon>LExistenciaProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LLibroIVACompra.resx">
+      <DependentUpon>LLibroIVACompra.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LLibroIVAVenta.resx">
+      <DependentUpon>LLibroIVAVenta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LPrecioCliente.resx">
+      <DependentUpon>LPrecioCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LPrecioLista.resx">
+      <DependentUpon>LPrecioLista.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LProducto.resx">
+      <DependentUpon>LProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LProveedor.resx">
+      <DependentUpon>LProveedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LResumenAcreedor.resx">
+      <DependentUpon>LResumenAcreedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LResumenDeudor.resx">
+      <DependentUpon>LResumenDeudor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LRubro.resx">
+      <DependentUpon>LRubro.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LTransporte.resx">
+      <DependentUpon>LTransporte.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LVendedor.resx">
+      <DependentUpon>LVendedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maestro.resx">
+      <DependentUpon>Maestro.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDocumento.resx">
+      <DependentUpon>MDocumento.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mensaje.resx">
+      <DependentUpon>Mensaje.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MExistencia.resx">
+      <DependentUpon>MExistencia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MImpuesto.resx">
+      <DependentUpon>MImpuesto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MPrecio.resx">
+      <DependentUpon>MPrecio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NActivacion.resx">
+      <DependentUpon>NActivacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NBanco.resx">
+      <DependentUpon>NBanco.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NCliente.resx">
+      <DependentUpon>NCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NComprobanteDinero.resx">
+      <DependentUpon>NComprobanteDinero.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NComprobanteProducto.resx">
+      <DependentUpon>NComprobanteProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NCuentaCompra.resx">
+      <DependentUpon>NCuentaCompra.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NDeposito.resx">
+      <DependentUpon>NDeposito.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NEmpresa.resx">
+      <DependentUpon>NEmpresa.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NFamilia.resx">
+      <DependentUpon>NFamilia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NImpositiva.resx">
+      <DependentUpon>NImpositiva.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NImpuesto.resx">
+      <DependentUpon>NImpuesto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NListaPrecio.resx">
+      <DependentUpon>NListaPrecio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NNumeracion.resx">
+      <DependentUpon>NNumeracion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NPrecioCliente.resx">
+      <DependentUpon>NPrecioCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NPrecioLista.resx">
+      <DependentUpon>NPrecioLista.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NProducto.resx">
+      <DependentUpon>NProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NProveedor.resx">
+      <DependentUpon>NProveedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NRubroProducto.resx">
+      <DependentUpon>NRubroProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NTipoValor.resx">
+      <DependentUpon>NTipoValor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NTransporte.resx">
+      <DependentUpon>NTransporte.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NUsuario.resx">
+      <DependentUpon>NUsuario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NVendedor.resx">
+      <DependentUpon>NVendedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PUsuario.resx">
+      <DependentUpon>PUsuario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RComprobanteDinero.resx">
+      <DependentUpon>RComprobanteDinero.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RComprobanteProducto.resx">
+      <DependentUpon>RComprobanteProducto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TableroControl.resx">
+      <DependentUpon>TableroControl.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Usuario.resx">
+      <DependentUpon>Usuario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VentaTec.resx">
+      <DependentUpon>VentaTec.vb</DependentUpon>
+    </EmbeddedResource>
+    <None Include="My Project\Settings.settings">
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="regisDataSet.xsc">
+      <DependentUpon>regisDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="regisDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>regisDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="regisDataSet.xss">
+      <DependentUpon>regisDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="registroDataSet.xsc">
+      <DependentUpon>registroDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="registroDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>registroDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="registroDataSet.xss">
+      <DependentUpon>registroDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="valoresDataSet.xsc">
+      <DependentUpon>valoresDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="valoresDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>valoresDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="valoresDataSet.xss">
+      <DependentUpon>valoresDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="ventaDataSet.xsc">
+      <DependentUpon>ventaDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="ventaDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ventaDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ventaDataSet.xss">
+      <DependentUpon>ventaDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="ventatecDataSet.xsc">
+      <DependentUpon>ventatecDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="ventatecDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ventatecDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ventatecDataSet.xss">
+      <DependentUpon>ventatecDataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\app.manifest">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent />
+    <PostBuildEvent />
+  </PropertyGroup>
+</Project>

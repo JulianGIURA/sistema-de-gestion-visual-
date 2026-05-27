@@ -1,0 +1,23 @@
+IMPORTANTE - LEA DETENIDAMENTE
+
+AL INSTALAR, COPIAR O, EN CUALQUIER CASO, UTILIZAR EL SOFTWARE SE CONSIDERA QUE USTED ESTÁ DE ACUERDO CON LOS TÉRMINOS Y CONDICIONES DE ESTE DOCUMENTO.
+
+GESTION puede ser utilizado para evaluación durante tiempo ilimitado en su estado Demo. Para utilizar todas las funciones de la copia del software TAL CUAL instalado en el equipo informático por tiempo ilimitado deberá activar el software al estado Profesional, comunicandose con el autor del programa por los medios descriptos.
+
+El usuario puede proporcionar a GESTION cualquier información acerca del funcionamiento y los problemas encontrados en el programa, así como las mejoras que el usuario considerase necesario incluir en aquel. Esos informes podrán ser utilizados por GESTION para cualquier propósito sin el consentimiento del usuario o contraprestación alguna para el mismo.
+
+Los derechos de propiedad intelectual sobre el programa, o "copyright", pertenecen exclusivamente a su autor, según consta en la sección "Acerca de GEstion.." dentro de la aplicación.  El usuario adquiere solamente el derecho a usarlo libremente en su sistema informático, con las únicas limitaciones que se detallan a continuación en este documento. En ningún caso esta licencia implica la cesión del derecho de propiedad sobre el software, por lo que el usuario no podrá proceder a su redistribución, venta, o modificación del código interno del programa mediante ingeniería inversa o por cualquier otro procedimiento, sin la autorización expresa y por escrito del autor.
+
+La licencia es exclusiva y no transferible a terceros, es indefinida en el tiempo, y da derecho a instalar el programa informático y "activar" el software al "estado Profesional" en un único ordenador con autorización del autor. Pero no incluye la actualización a versiones posteriores del programa, o modificaciones necesarias en el futuro.
+
+La instalación de GEstion en otro equipo siempre es posible en su estado Demo y solo puede estar en estado Profesional comunicándose con el autor de la aplicación, de modo que no dejen de cumplirse las condiciones especificadas en el párrafo anterior.
+
+La licencia es efectiva hasta su cancelación.  La cancelación se producirá automáticamente sin recibir notificación expresa de GESTION en el caso de no cumplirse alguna de las condiciones previstas en esta licencia.  En este caso, el usuario deberá destruir todas las copias que posea del programa en estado Profesional.
+
+GESTION no puede asegurar que sus prestaciones sean las que en opinión del usuario debieran cumplirse.  Ante la imposibilidad material de poner a prueba el programa en la gran variedad de ordenadores existentes, con todos los sistemas operativos y sus diferentes versiones y actualizaciones en circulación, y en interacción con las múltiples configuraciones particulares que en la práctica pueden hallarse, GESTION considera que es el propio usuario quien en todo caso debe cerciorarse previamente,  mediante el estudio de las características del software en estado Demo, de la completa idoneidad de GEstion 2008 a las circunstancias específicas de su equipo informático, de su red, y de su empresa, y que, en un supuesto afirmativo, el cliente acepta el programa TAL CUAL, sin derecho a exigir ningún tipo de modificación que no haya sido pactada con anterioridad.
+
+En caso de contener la aplicación algún error, GESTION se compromete a resolverlo, en caso de ser posible, a la mayor brevedad de tiempo posible, pero no se responsabilizará de los daños directos o indirectos, consecuencia de la utilización o imposibilidad de utilización de la aplicación, incluida la pérdida de datos que eventualmente pudiera producirse con ocasión de, o en relación con, la utilización del software autorizado. La integridad y conservación de los ficheros de datos, como de activación, corre por cuenta exclusiva del usuario, quien deberá obtener y mantener copias de seguridad periódicas.  La responsabilidad de GESTION estará limitada a la substitución del programa defectuoso o a la devolución, como máximo, del importe abonado, siempre en un plazo de 5 días corridos a partir de la fecha de compra.  Esta garantía limitada será nula si el defecto del software es resultado de accidente, abuso, virus, o utilización incorrecta.
+
+GESTION no se responsabiliza por cualquier daño ocasionado por el uso de esta aplicación informática.
+
+GESTION se reserva el derecho a modificar en futuras versiones del programa cualquiera de sus características y prestaciones, sin necesidad de aviso previo.

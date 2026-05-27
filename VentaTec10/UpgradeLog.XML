@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="VentaTec10">
+</Property><Property Name="Archivo de la solución" Value="C:\Users\Diego\Documents\MundoTec.com.ar\Código Fuente\VT2008 VB2010 Express 10\VentaTec10\VentaTec10.sln">
+</Property><Property Name="Date" Value="lunes, 16 de enero de 2012">
+</Property><Property Name="Time" Value="16:49 p.m.">
+</Property></Properties><Event ErrorLevel="0" Project="VentaTec10" Source="VentaTec10.vbproj" Description="Proyecto convertido correctamente">
+</Event><Event ErrorLevel="3" Project="VentaTec10" Source="VentaTec10.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="VentaTec10.sln" Description="La solución se convirtió correctamente">
+</Event><Event ErrorLevel="3" Project="" Source="VentaTec10.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="VentaTec10" Source="VentaTec10.vbproj" Description="Examen completo: no es necesario actualizar los archivos de proyecto.">
+</Event></UpgradeLog>

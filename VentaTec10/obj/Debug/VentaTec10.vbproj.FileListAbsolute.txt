@@ -1,0 +1,472 @@
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\Interop.JRO.dll
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.vbproj.ResolveComReference.cache
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\VentaTec.exe
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\VentaTec.pdb
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\VentaTec.xml
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\Interop.JRO.dll
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Acercade.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.AExistencia.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.BValorEconomico.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CBanco.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CCliente.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CComisionVendedor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CComprobanteDinero.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CComprobanteProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CCuentaCompra.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CDeposito.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CEComprobanteDinero.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CEComprobanteProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CExistencia.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CFamilia.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CFechaPromedio.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CImpositiva.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CImpuesto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CListaPrecio.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CNumeracion.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CompactarBD.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Configuracion.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CPrecioCliente.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CPrecioLista.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CProveedor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CResumenBanco.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CRubroProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CSaldoBanco.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CSaldoCliente.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CSaldoProveedor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CTipoValor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CTransporte.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CVendedor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.EComprobanteDinero.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.EComprobanteProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.EValorBanco.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICDComprobanteProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICDValorCartera.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICDValorEconomico.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.IconMenuItem.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICPComprobanteProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICPCtaCompra.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICPHerencia.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICPProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LAcreedores.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LBanco.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LCheque.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LCliente.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LComprobanteDinero.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LComprobanteProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LCtaCompra.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LDeposito.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LDeudores.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LExistenciaProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LLibroIVACompra.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LLibroIVAVenta.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LPrecioCliente.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LPrecioLista.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LProveedor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LResumenAcreedor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LResumenDeudor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LRubro.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LTransporte.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LVendedor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Maestro.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.MDocumento.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Mensaje.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.MExistencia.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.MImpuesto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.MPrecio.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NActivacion.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NBanco.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NCliente.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NComprobanteDinero.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NComprobanteProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NCuentaCompra.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NDeposito.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NEmpresa.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NFamilia.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NImpositiva.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NImpuesto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NListaPrecio.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NNumeracion.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NPrecioCliente.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NPrecioLista.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NProveedor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NRubroProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NTipoValor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NTransporte.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NUsuario.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NVendedor.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.PUsuario.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.RComprobanteDinero.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.RComprobanteProducto.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.TableroControl.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Usuario.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.VentaTec.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec.exe
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec.xml
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec.pdb
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\VentaTec.exe.config
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\regis.mdb
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\registro.mdb
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\venta.mdb
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\ventatec.mdb
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Resources.resources
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\valores.mdb
+C:\Documents and Settings\Diego\Mis documentos\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\VentaTec.exe.config
+C:\Documents and Settings\Diego\Mis documentos\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\Interop.JRO.dll
+C:\Documents and Settings\Diego\Mis documentos\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.vbproj.ResolveComReference.cache
+C:\Documents and Settings\Diego\Mis documentos\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec.exe
+C:\Documents and Settings\Diego\Mis documentos\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec.xml
+C:\Documents and Settings\Diego\Mis documentos\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec.pdb
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\GenerateResource.read.1.tlog
+C:\Users\Diego\Documents\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\GenerateResource.write.1.tlog
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\VentaTec.exe.config
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\Interop.JRO.dll
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.vbproj.ResolveComReference.cache
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec.exe
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec.xml
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec.pdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\regis.mdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\registro.mdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\valores.mdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\venta.mdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\ventatec.mdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\VentaTec.exe
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\VentaTec.pdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\VentaTec.xml
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\bin\Interop.JRO.dll
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Acercade.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.AExistencia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.BValorEconomico.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CComisionVendedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CCuentaCompra.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CDeposito.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CEComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CEComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CExistencia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CFamilia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CFechaPromedio.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CImpositiva.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CImpuesto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CListaPrecio.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CNumeracion.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CompactarBD.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Configuracion.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CPrecioCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CPrecioLista.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CProveedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CResumenBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CRubroProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CSaldoBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CSaldoCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CSaldoProveedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CTipoValor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CTransporte.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.CVendedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.EComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.EComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.EValorBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICDComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICDValorCartera.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICDValorEconomico.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.IconMenuItem.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICPComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICPCtaCompra.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICPHerencia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.ICPProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LAcreedores.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LCheque.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LCtaCompra.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LDeposito.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LDeudores.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LExistenciaProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LLibroIVACompra.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LLibroIVAVenta.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LPrecioCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LPrecioLista.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LProveedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LResumenAcreedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LResumenDeudor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LRubro.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LTransporte.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.LVendedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Maestro.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.MDocumento.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Mensaje.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.MExistencia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.MImpuesto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.MPrecio.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Resources.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NActivacion.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NCuentaCompra.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NDeposito.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NEmpresa.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NFamilia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NImpositiva.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NImpuesto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NListaPrecio.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NNumeracion.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NPrecioCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NPrecioLista.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NProveedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NRubroProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NTipoValor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NTransporte.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NUsuario.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.NVendedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.PUsuario.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.RComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.RComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.TableroControl.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.Usuario.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.VentaTec.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10\VentaTec10\obj\Debug\VentaTec10.vbproj.GenerateResource.Cache
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\Interop.JRO.dll
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.vbproj.ResolveComReference.cache
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\regis.mdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\registro.mdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\valores.mdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\venta.mdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\ventatec.mdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\Interop.JRO.dll
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Acercade.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.AExistencia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.BValorEconomico.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CComisionVendedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CCuentaCompra.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CDeposito.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CEComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CEComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CExistencia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CFamilia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CFechaPromedio.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CImpositiva.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CImpuesto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CListaPrecio.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CNumeracion.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CompactarBD.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Configuracion.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CPrecioCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CPrecioLista.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CProveedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CResumenBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CRubroProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CSaldoBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CSaldoCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CSaldoProveedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CTipoValor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CTransporte.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CVendedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.EComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.EComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.EValorBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICDComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICDValorCartera.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICDValorEconomico.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.IconMenuItem.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICPComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICPCtaCompra.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICPHerencia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICPProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LAcreedores.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LCheque.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LCtaCompra.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LDeposito.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LDeudores.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LExistenciaProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LLibroIVACompra.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LLibroIVAVenta.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LPrecioCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LPrecioLista.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LProveedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LResumenAcreedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LResumenDeudor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LRubro.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LTransporte.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LVendedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Maestro.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.MDocumento.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Mensaje.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.MExistencia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.MImpuesto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.MPrecio.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Resources.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NActivacion.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NBanco.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NCuentaCompra.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NDeposito.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NEmpresa.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NFamilia.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NImpositiva.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NImpuesto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NListaPrecio.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NNumeracion.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NPrecioCliente.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NPrecioLista.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NProveedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NRubroProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NTipoValor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NTransporte.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NUsuario.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NVendedor.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.PUsuario.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.RComprobanteDinero.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.RComprobanteProducto.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.TableroControl.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Usuario.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.VentaTec.resources
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.vbproj.GenerateResource.Cache
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\GEstion.exe.config
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\GEstion.exe
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\GEstion.pdb
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\GEstion.xml
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\GEstion.exe
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\GEstion.xml
+E:\MundoTec\Desarrollo software\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\GEstion.pdb
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\GEstion.exe.config
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\Interop.JRO.dll
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.vbproj.ResolveComReference.cache
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\GEstion.exe
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\GEstion.xml
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\GEstion.pdb
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\regis.mdb
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\registro.mdb
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\valores.mdb
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\venta.mdb
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\ventatec.mdb
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\GEstion.exe
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\GEstion.pdb
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\GEstion.xml
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\bin\Interop.JRO.dll
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Acercade.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.AExistencia.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.BValorEconomico.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CBanco.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CCliente.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CComisionVendedor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CComprobanteDinero.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CComprobanteProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CCuentaCompra.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CDeposito.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CEComprobanteDinero.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CEComprobanteProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CExistencia.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CFamilia.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CFechaPromedio.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CImpositiva.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CImpuesto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CListaPrecio.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CNumeracion.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CompactarBD.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Configuracion.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CPrecioCliente.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CPrecioLista.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CProveedor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CResumenBanco.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CRubroProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CSaldoBanco.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CSaldoCliente.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CSaldoProveedor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CTipoValor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CTransporte.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.CVendedor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.EComprobanteDinero.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.EComprobanteProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.EValorBanco.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICDComprobanteProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICDValorCartera.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICDValorEconomico.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.IconMenuItem.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICPComprobanteProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICPCtaCompra.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICPHerencia.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.ICPProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LAcreedores.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LBanco.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LCheque.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LCliente.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LComprobanteDinero.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LComprobanteProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LCtaCompra.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LDeposito.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LDeudores.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LExistenciaProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LLibroIVACompra.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LLibroIVAVenta.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LPrecioCliente.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LPrecioLista.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LProveedor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LResumenAcreedor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LResumenDeudor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LRubro.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LTransporte.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.LVendedor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Maestro.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.MDocumento.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Mensaje.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.MExistencia.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.MImpuesto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.MPrecio.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Resources.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NActivacion.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NBanco.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NCliente.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NComprobanteDinero.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NComprobanteProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NCuentaCompra.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NDeposito.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NEmpresa.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NFamilia.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NImpositiva.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NImpuesto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NListaPrecio.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NNumeracion.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NPrecioCliente.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NPrecioLista.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NProveedor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NRubroProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NTipoValor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NTransporte.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NUsuario.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.NVendedor.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.PUsuario.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.RComprobanteDinero.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.RComprobanteProducto.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.TableroControl.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.Usuario.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.VentaTec.resources
+C:\Users\win7\Documents\CODIGOFUENTE\CodigoFuenteSoftwareGestion\VT2008 VB2010 Express 10 CODIGO FUENTE\VentaTec10\obj\Debug\VentaTec10.vbproj.GenerateResource.Cache

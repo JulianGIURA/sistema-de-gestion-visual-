@@ -1,0 +1,2 @@
+El archivo MSCHRT20.OCX es un componente OCX que permite Graficar en el Form "Tablero de Control" de VentaTec 2008.
+Debe ser Registrado en la PC Desarrollo, y es aconsejable copiarlo en el directorio C:\WINDOWS\SYSTEM32\.

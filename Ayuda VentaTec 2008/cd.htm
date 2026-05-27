@@ -1,0 +1,78 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>Comprobantes de dinero</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+</head>
+
+<body>
+<p><strong><font face="Verdana, Arial, Helvetica, sans-serif">Comprobantes de 
+  dinero</font></strong></p>
+<p><font size="2" face="Verdana, Arial, Helvetica, sans-serif">Por medio de los 
+  comprobantes de dinero se realizan casi todos los movimientos de dinero del 
+  establecimiento. El &uacute;nico que se hace en forma externa, es extraer valores 
+  econ&oacute;micos del banco que se realiza por la ventana &quot;Extracci&oacute;n 
+  de valores econ&oacute;micos del banco&quot; del men&uacute; &quot;Tareas&quot;. 
+  Con las ventanas &quot;Nuevo/Modificar/Eliminar configuraci&oacute;n comprobante 
+  de dinero&quot; y &quot;Consultar configuraci&oacute;n comprobante de dinero&quot; 
+  del men&uacute; &quot;Comprobantes&quot; se crean y configuran los comprobantes 
+  de dinero. En donde entre otras cosas se define:</font></p>
+<ul>
+  <li><font size="2" face="Verdana, Arial, Helvetica, sans-serif">Si es con cliente, 
+    proveedor, banco, o entrada/salida</font></li>
+  <li><font size="2" face="Verdana, Arial, Helvetica, sans-serif">Se configura 
+    si se ingresan/egresan de valores econ&oacute;micos</font></li>
+  <li><font size="2" face="Verdana, Arial, Helvetica, sans-serif">Configuraci&oacute;n 
+    de c&aacute;lculo de fecha promedio de pagos de valores econ&oacute;micos</font></li>
+  <li><font size="2" face="Verdana, Arial, Helvetica, sans-serif">Suma, o resta 
+    valores en cartera</font></li>
+  <li><font size="2" face="Verdana, Arial, Helvetica, sans-serif">Lleva o no imputaci&oacute;n 
+    de comprobantes de producto</font></li>
+  <li><font size="2" face="Verdana, Arial, Helvetica, sans-serif">Configuraci&oacute;n 
+    impresi&oacute;n</font></li>
+</ul>
+<p><font size="2" face="Verdana, Arial, Helvetica, sans-serif">Configurando estos 
+  valores, y colocando un nombre se crean los comprobantes de dinero, como por 
+  ejemplo recibos de clientes y ordenes de pago a proveedores. En la pesta&ntilde;a 
+  &quot;Datos de cuenta&quot; El &quot;Movimiento en cartera con&quot; indica 
+  con qui&eacute;n se hace el movimiento a o desde la cartera. La &quot;Operaci&oacute;n 
+  cartera&quot; indica si los valores se restan o suman en cartera y en la contraparte 
+  seleccionada en &quot;Movimiento en cartera con&quot; se hace la operaci&oacute;n 
+  inversa en saldo de cuenta corriente, excepto &quot;Entrada/Salida&quot; que 
+  no lleva registro. El sistema trae ya configurado algunos comprobantes para 
+  facilitar la configuraci&oacute;n del mismo.</font></p>
+<p><font size="2" face="Verdana, Arial, Helvetica, sans-serif">Por medio de la 
+  ventana &quot;Emitir comprobante de dinero&quot;, del men&uacute; &quot;Comprobante&quot;, 
+  que es posible llamarla por medio de &quot;Maestro de ventanas&quot;, se genera 
+  la emisi&oacute;n del comprobante seleccionado. El primer paso es elegir el 
+  comprobante y luego el cliente, proveedor, o banco, seg&uacute;n su configuraci&oacute;n. 
+  La <a href="numeracion.htm" title="Numeración de comprobantes">numeración</a> 
+  del mismo puede ser manual o autom&aacute;tica, que en este &uacute;ltimo caso, 
+  se configura en las ventanas &quot;Nuevo/Modificar/Eliminar numeraci&oacute;n 
+  de comprobantes&quot; y &quot;Consultar numeraci&oacute;n de comprobantes&quot;. 
+  El siguiente paso es ingresar el importe total del movimiento econ&oacute;mico 
+  que representa el comprobante. Luego se ingresan que tipos de valores econ&oacute;micos 
+  y sus datos que forma el importe total. Si se utiliza el bot&oacute;n &quot;Valor 
+  en cartera&quot;, se podr&aacute;n manejar los valores que se encuentran en 
+  ese momento en cartera para realizar el movimiento en cuesti&oacute;n. Este 
+  bot&oacute;n estar&aacute; activo, siempre y cuando el comprobante est&eacute; 
+  configurado como egreso de valores. Los valores en cartera solo egresan del 
+  sistema si se los seleccionan de ah&iacute;, en caso que el valor sea egresado 
+  en forma manual, no se descontar&aacute; de cartera aunque este en ella. Los 
+  valores ingresan autom&aacute;ticamente en cartera cuando el comprobante de 
+  dinero est&aacute; configurado como ingreso de valores, o suma en cartera. Durante 
+  el ingreso de los valores hay que ingresar un n&uacute;mero de identificaci&oacute;n 
+  por medio de la variable con el nombre &quot;N&uacute;mero&quot;. En el caso 
+  de ser, por ejemplo, un cheque, es el n&uacute;mero de identificaci&oacute;n 
+  del mismo, pero si es efectivo, puede ser simplemente un n&uacute;mero correlativo 
+  como ser 1, 2, y as&iacute; sucesivamente.<br>
+  Luego, en caso de estar configurado, se imputan los comprobantes de producto 
+  necesarios. Simplemente se selecciona el tipo de comprobante, y luego uno en 
+  particular por medio de su n&uacute;mero. S&oacute;lo se mostrar&aacute;n los 
+  comprobantes que est&aacute;n con saldo deudor o acreedor, seg&uacute;n corresponda. 
+  El siguiente paso es indicar el importe a debitar o acreditar, y hacer click 
+  con el bot&oacute;n izquierdo del mouse en &quot;Nueva imputaci&oacute;n&quot; 
+  o presionar enter. En pantalla se indica, en todo momento, el valor faltante 
+  a imputar, y el importe que se puede tomar del comprobante seleccionado.</font></p>
+</body>
+</html>
